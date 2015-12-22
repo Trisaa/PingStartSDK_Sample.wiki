@@ -27,6 +27,6 @@
 > Note: When testing your appication, try to check whether your mobile's network is effective to open GooglePlay or Google.
 
 ## More
-[changelog]()  
+[changelog](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Change-Log)  
 [FAQ]()  
 If you still have any question, please feel free to contact us at: developer@pingstart.com :)
