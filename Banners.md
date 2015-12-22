@@ -48,7 +48,7 @@ Next, instantiate an AdManager object and make a request to load an ad.
 	
 > Note: The parameter "this" must be an instance of Activity, because we need it to construct a banner view.
 		
-> Note: Use the publisherId and slotId you obtained on the [Getting Started](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Getting-Started) guide.
+> Note: Use the publisherId and slotId you obtained on the [Getting Started](https://github.com/Trisaa/PingStartSDK_Sample/wiki/PingStartSDK-Intergration) guide.
 
 > Note: The callback onAdClicked may not be called sometimes, it's called only when the type of the ad is "app", but the callback onAdOpened will be called whenever the ad is openned in market or brower.Make sure your code is strong enough to handle these cases.
 
