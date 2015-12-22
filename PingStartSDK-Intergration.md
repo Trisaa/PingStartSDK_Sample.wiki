@@ -22,7 +22,7 @@
 [Native Ads](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Native-Ads)  
 [Multiple Native Ads](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Multiple-Native-Ads)  
 
-> Note: There are features in the PingStartSDK which are not supported on Android API less than Levels 14, if you have extra needs, just contact us.
+> Note: There are features in the PingStartSDK which are not supported on Android API less than Levels 15, if you have extra needs, just contact us.
 
 > Note: When testing your appication, try to check whether your mobile's network is effective to open GooglePlay or Google.
 
