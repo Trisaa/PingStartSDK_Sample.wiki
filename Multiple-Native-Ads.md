@@ -49,7 +49,7 @@ Please note that you must register the ad's view with the NativeAdsManager insta
 	
 > Note: When an ad is loaded, the following properties will include some value: title, description, icon, coverImage and callToAction. Other properties might be null or empty. Make sure your code is strong enough to handle these cases.	
 	
-> Note: Use the publisherId and slotId you obtained on the [Getting Started](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Getting-Started) guide.
+> Note: Use the publisherId and slotId you obtained on the [Getting Started](https://github.com/Trisaa/PingStartSDK_Sample/wiki/PingStartSDK-Intergration) guide.
 
 > Note: The callback onAdClicked() may not be called sometimes, it's called only when the type of the ad is "app", but the callback onAdOpened() will be called whenever the ad is openned in market or brower.Make sure your code is strong enough to deal with this situation.
 
