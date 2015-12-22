@@ -18,7 +18,7 @@
 		</receiver>  
 ## Implementation
 [Banners](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Banners)  
-[Interstitial Ads]()  
-[Native Ads]()  
-[Multiple Native Ads]()  
+[Interstitial Ads](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Interstitial-Ads)  
+[Native Ads](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Native-Ads)  
+[Multiple Native Ads](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Multiple-Native-Ads)  
 ## More
