@@ -55,11 +55,11 @@ Next, instantiate an AdManager object and make a request to load an ad.
             android:name="com.facebook.ads.InterstitialAdActivity"
             android:configChanges="keyboardHidden|orientation|screenSize" />
 
-> Note: The parameter "this" must be an instance of Activity, because we need it to draw layouts.
+> Note: The parameter "this" must be an instance of Activity, because we need it to construct a banner view.
 		
 > Note: Use the publisherId and slotId you obtained on the [Getting Started]() guide.
 
-> Note: The callback onAdClicked may not be called sometimes, it's called only when the type of the ad is "app", but the callback onAdOpened will be called whenever the ad is openned in market or brower.Make sure your code is strong enough to deal with this situation.
+> Note: The callback onAdClicked may not be called sometimes, it's called only when the type of the ad is "app", but the callback onAdOpened will be called whenever the ad is openned in market or brower.Make sure your code is strong enough to handle these cases.
 
 Lastly, add the following code to your activity's onDestroy() function to release resources the AdManager use:
 
