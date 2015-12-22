@@ -65,6 +65,10 @@ Please note that you must register the ad's view with the AdManager instance to 
 		mAdManager.registerNativeView(adButton);
 		
 In cases where you re-use the view to show different ads over time, make sure to call unregisterView() before registering the same view with a different instance of AdManager.
+
+> Note: If you want to use your own facebook placementId, instantiate the AdManager object like this:
+
+		mAdsManager = new AdManager(this, YOUR_PUBLISHERID, YOUR_SLOTID, YOUR_PLACEMENTID, true);
 	
 > Note: When an ad is loaded, the following properties will include some value: title, description, icon, coverImage and callToAction. Other properties might be null or empty. Make sure your code is strong enough to handle these cases.	
 	
