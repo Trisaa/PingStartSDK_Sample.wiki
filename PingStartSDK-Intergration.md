@@ -1,4 +1,4 @@
-## Quick Start
+## Getting Started
 #####1. You need to register on [PingStart](http://pingstart.com).
 #####2. Get your own publisherId and create your Ads slotId.  
 [test1](http://7xoww9.com1.z0.glb.clouddn.com/pingstart_step1.png)
@@ -21,4 +21,12 @@
 [Interstitial Ads](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Interstitial-Ads)  
 [Native Ads](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Native-Ads)  
 [Multiple Native Ads](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Multiple-Native-Ads)  
+
+> Note: There are features in the PingStartSDK which are not supported on Android API less than Levels 14, if you have extra needs, just contact us.
+
+> Note: When testing your appication, try to check whether your mobile's network is effective to open GooglePlay or Google.
+
 ## More
+[changelog]()  
+[FAQ]()  
+If you still have any question, please feel free to contact us at: developer@pingstart.com :)
