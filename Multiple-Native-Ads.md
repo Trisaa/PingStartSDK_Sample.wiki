@@ -1,4 +1,4 @@
-## Using the Native Ad API in Android
+## Using the Multiple Native Ad API in Android
 The NativeAdsManager allows you to load a set of Native Ads and then use them within your application.
 
 #### Implementation
