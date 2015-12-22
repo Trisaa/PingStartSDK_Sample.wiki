@@ -17,7 +17,7 @@
 				</intent-filter>  
 		</receiver>  
 ## Implementation
-[Banners]()  
+[Banners](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Banners)  
 [Interstitial Ads]()  
 [Native Ads]()  
 [Multiple Native Ads]()  
