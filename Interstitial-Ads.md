@@ -1,0 +1,72 @@
+## Adding Interstitial Ads to your Android app 
+The PingStartSDK allows you to monetize your Android apps with both PingStart ads and Facebook ads. This guide explains how to add interstitial ads to your app.An interstitial ad is a full screen ad that you can show in your app.
+#### Implementation
+Now, add the following code at the top of your activity class in order to import the PingStartSDK:  
+
+		import com.pingstart.adsdk.AdManager;
+		import com.pingstart.adsdk.InterstitialListener;
+		import com.pingstart.adsdk.model.Ad;
+Next, instantiate an AdManager object and make a request to load an ad.
+
+        private AdManager mAdsManager;
+        @Override
+        public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        mAdsManager = new AdManager(this, YOUR_PUBLISHERID, YOUR_SLOTID);
+        mAdsManager.setListener(new InterstitialListener() {
+		
+		@Override
+        public void onAdClosed() {
+            // Ad was closed           
+        }
+
+        @Override
+        public void onAdError() {
+			// Ad failed to load. 
+        }
+
+        @Override
+         public void onAdLoaded(Ad ad) {
+			// Ad was loaded. 
+			// You can now display the full screen ad using this code: 
+			mAdsManager.showInterstitial();
+        }
+
+        @Override
+        public void onAdOpened() {
+			// Use this function to detect when an ad was opened.
+        }
+
+        @Override
+        public void onAdClicked() {
+			// Use this function to detect when an ad was clicked.
+        }
+        });
+        mAdsManager.loadAd();
+        }
+		
+> Note: If you want to use your own facebook placementId, instantiate the AdManager object like this:
+
+		mAdsManager = new AdManager(this, YOUR_PUBLISHERID, YOUR_SLOTID, YOUR_PLACEMENTID, true);
+		
+> Also,register the InterstitialAdActivity on the AndroidManifest file:
+	
+		<activity
+            android:name="com.facebook.ads.InterstitialAdActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+
+> Note: The parameter "this" must be an instance of Activity, because we need it to draw layouts.
+		
+> Note: Use the publisherId and slotId you obtained on the [Getting Started]() guide.
+
+> Note: The callback onAdClicked may not be called sometimes, it's called only when the type of the ad is "app", but the callback onAdOpened will be called whenever the ad is openned in market or brower.Make sure your code is strong enough to deal with this situation.
+
+Lastly, add the following code to your activity's onDestroy() function to release resources the AdManager use:
+
+		@Override
+		public void onDestroy() {
+			super.onDestroy();
+			if(mAdsManager != null){
+			    mAdsManager.destroy();
+			}
+		}
