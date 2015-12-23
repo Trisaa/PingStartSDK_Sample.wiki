@@ -24,7 +24,7 @@
 
 > Note: There are features in the PingStartSDK which are not supported on Android API less than Levels 15, if you have extra needs, just contact us.
 
-> Note: When testing your appication, try to check whether your mobile's network is effective to open GooglePlay or Google.
+> Note: When testing your application, try to check whether your mobile's network is effective to open GooglePlay or Google.
 
 ## More
 [changelog](https://github.com/Trisaa/PingStartSDK_Sample/wiki/Change-Log)  
