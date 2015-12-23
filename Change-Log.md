@@ -1,13 +1,6 @@
 ### PingStartSDK for Android Changelog
 Changelog and release notes for the PingStartSDK for Android.
 
-#### 3.0.3 - December 22,2015
-##### Added
-* Added dismissInterstitial() method
-
-##### Fixed
-* fixed CloseView not showing in some situation
-
 #### 3.0.2 - December 7,2015
 ##### Added
 * loading multiple Native Ads is available
