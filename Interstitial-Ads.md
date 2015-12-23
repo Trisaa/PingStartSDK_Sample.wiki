@@ -59,7 +59,7 @@ Next, instantiate an AdManager object and make a request to load an ad.
 		
 > Note: Use the publisherId and slotId you obtained on the [Getting Started](https://github.com/Trisaa/PingStartSDK_Sample/wiki/PingStartSDK-Intergration) guide.
 
-> Note: The callback onAdClicked() may not be called sometimes, it's called only when the type of the ad is "app", but the callback onAdOpened() will be called whenever the ad is openned in market or brower.Make sure your code is strong enough to handle these cases.
+> Note: The callback onAdClicked() may not be called sometimes, it's called only when the type of the ad is "app", but the callback onAdOpened() will be called whenever the ad is openned in market or browser.Make sure your code is strong enough to handle these cases.
 
 Lastly, add the following code to your activity's onDestroy() function to release resources the AdManager use:
 
