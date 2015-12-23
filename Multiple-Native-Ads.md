@@ -51,7 +51,7 @@ Please note that you must register the ad's view with the NativeAdsManager insta
 	
 > Note: Use the publisherId and slotId you obtained on the [Getting Started](https://github.com/Trisaa/PingStartSDK_Sample/wiki/PingStartSDK-Intergration) guide.
 
-> Note: The callback onAdClicked() may not be called sometimes, it's called only when the type of the ad is "app", but the callback onAdOpened() will be called whenever the ad is openned in market or brower.Make sure your code is strong enough to deal with this situation.
+> Note: The callback onAdClicked() may not be called sometimes, it's called only when the type of the ad is "app", but the callback onAdOpened() will be called whenever the ad is openned in market or browser.Make sure your code is strong enough to deal with this situation.
 
 > Note: The NativeAdsManager can hold at most 10 unique ads at once but the num of ads got back from the server may less than you suppose to get, make sure your code can handle these cases.
 
