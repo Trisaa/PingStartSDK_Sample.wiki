@@ -74,7 +74,7 @@ In cases where you re-use the view to show different ads over time, make sure to
 	
 > Note: Use the publisherId and slotId you obtained on the [Getting Started](https://github.com/Trisaa/PingStartSDK_Sample/wiki/PingStartSDK-Intergration) guide.
 
-> Note: The callback onAdClicked may not be called sometimes, it's called only when the type of the ad is "app", but the callback onAdOpened will be called whenever the ad is openned in market or brower.Make sure your code is strong enough to deal with this situation.
+> Note: The callback onAdClicked may not be called sometimes, it's called only when the type of the ad is "app", but the callback onAdOpened will be called whenever the ad is openned in market or browser.Make sure your code is strong enough to deal with this situation.
 
 > Note: Ad metadata that you receive can be cached and re-used for up to 1 hours. If you plan to use the metadata after this time period, make a call to load a new ad.
 
