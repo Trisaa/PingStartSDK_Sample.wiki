@@ -14,4 +14,4 @@ Changelog and release notes for the PingStartSDK for Android.
 * Polymer audiencenetwork and pingstart 
 
 ##### Modified
-* Improved performance if BannerView and InterstitialView
+* Improved performance of BannerView and InterstitialView
