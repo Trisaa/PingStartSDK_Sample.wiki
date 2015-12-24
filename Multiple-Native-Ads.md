@@ -42,6 +42,69 @@ Next, instantiate an NativeAdsManager object and make a request to load ads.
 Please note that you must register the ad's view with the NativeAdsManager instance to enable that. To make the whole view clickable register the view using:
 
 		mNativeAdsManager.registerNativeView(ad, adButton);
+		
+It's recommended that you get ads' data ahead of the time you want to show the ad, here is how you can use it:
+
+        mNativeAdsManager.preLoad();
+		
+		//Suppose we have a operation lasting for 5000ms before showing the ads
+        new Handler().postDelayed(new Runnable() {
+            @Override
+            public void run() {
+                if (mNativeAdsManager.isLoaded()) {
+                    ArrayList<Ad> ads = mNativeAdsManager.getNativeAds();
+					if(ads == null){
+                        return;
+                    }
+                    for (int i = 0; i < ads.size(); i++) {
+                        switch (i) {
+                            case 0:
+                                ads.get(0).displayCoverImage(icon1);
+                                text1.setText(ads.get(0).getTitle());
+                                mNativeAdsManager.registerNativeView(ads.get(0), icon1);
+                                break;
+                            case 1:
+                                ads.get(1).displayCoverImage(icon2);
+                                text2.setText(ads.get(1).getTitle());
+                                mNativeAdsManager.registerNativeView(ads.get(1), icon2);
+                                break;
+                            case 2:
+                                ads.get(2).displayCoverImage(icon3);
+                                text3.setText(ads.get(2).getTitle());
+                                mNativeAdsManager.registerNativeView(ads.get(2), icon3);
+                                break;
+                            case 3:
+                                ads.get(3).displayCoverImage(icon4);
+                                text4.setText(ads.get(3).getTitle());
+                                mNativeAdsManager.registerNativeView(ads.get(3), icon4);
+                                break;
+                        }
+                    }
+                    mNativeAdsManager.setListener(new NativeAdsManager.AdsListener() {
+                        @Override
+                        public void onAdError() {
+
+                        }
+
+                        @Override
+                        public void onAdLoaded(ArrayList<Ad> ads) {
+
+                        }
+
+                        @Override
+                        public void onAdClicked() {
+                            LogUtils.i("NativeAdsManager", " onAdClicked");
+                        }
+
+                        @Override
+                        public void onAdOpened() {
+                            LogUtils.i("NativeAdsManager", " onAdOpened");
+                        }
+                    });
+                }
+            }
+        }, 5000);
+ 
 
 > Note: If you want to use your own facebook placementId, instantiate the NativeAdsManager object like this:
 
