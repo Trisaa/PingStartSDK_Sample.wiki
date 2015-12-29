@@ -3,7 +3,7 @@
 #####2. Get your own publisherId and create your Ads slotId.  
 ![step1](http://7xoww9.com1.z0.glb.clouddn.com/pingstart_step1.png)
 #####3. Download the latest PingStartSDK_x.x.x and copy all jars to the "lib" directory of your project.  
-![step2](http://7xoww9.com1.z0.glb.clouddn.com/pingstart_step2.png)
+![step2](http://7xoww9.com1.z0.glb.clouddn.com/pingstart_step3.jpg)
 
 ## Update your AndroidManifest file
 #####Declare the INTERNET and ACCESS_NETWORK_STATE permissions:       
