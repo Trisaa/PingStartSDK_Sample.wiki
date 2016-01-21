@@ -14,7 +14,8 @@ Next, instantiate an NativeAdsManager object and make a request to load ads.
 		protected void onCreate(Bundle savedInstanceState) {
 			super.onCreate(savedInstanceState);
 			setContentView(R.layout.activity_main);
-			mNativeAdsManager = new NativeAdsManager(this, YOUR_PUBLISHERID, YOUR_SLOTID, numAdsRequested);
+			//YOUR_PLACEMENTID1 is cpm first, YOUR_PLACEMENTID2 is fill-rate first
+			mNativeAdsManager = new NativeAdsManager(this, YOUR_PUBLISHERID, YOUR_SLOTID, numAdsRequested, YOUR_PLACEMENTID1, YOUR_PLACEMENTID2);
 			mNativeAdsManager.setListener(new NativeAdsManager.AdsListener() {
 				@Override
 				public void onAdError() {
@@ -106,7 +107,7 @@ It's recommended that you get ads' data ahead of the time you want to show the a
         }, 5000);
  
 
-> Note: If you want to use your own facebook placementId, instantiate the NativeAdsManager object like this:
+> Note: If your SDK version is less than 3.1.0, instantiate the NativeAdsManager object like this:
 
 		mNativeAdsManager = new NativeAdsManager(this, YOUR_PUBLISHERID, YOUR_SLOTID, numAdsRequested, YOUR_PLACEMENTID, true);
 	
