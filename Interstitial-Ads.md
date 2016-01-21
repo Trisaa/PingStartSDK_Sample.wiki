@@ -12,7 +12,8 @@ Next, instantiate an AdManager object and make a request to load an ad.
         @Override
         public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        mAdsManager = new AdManager(this, YOUR_PUBLISHERID, YOUR_SLOTID);
+        //YOUR_PLACEMENTID1 is cpm first, YOUR_PLACEMENTID2 is fill-rate first
+        mAdsManager = new AdManager(this, YOUR_PUBLISHERID, YOUR_SLOTID, YOUR_PLACEMENTID1, YOUR_PLACEMENTID2);
         mAdsManager.setListener(new InterstitialListener() {
 		
 		@Override
@@ -45,7 +46,7 @@ Next, instantiate an AdManager object and make a request to load an ad.
         mAdsManager.loadAd();
         }
 		
-> Note: If you want to use your own facebook placementId, instantiate the AdManager object like this:
+> Note: If your SDK version is less than 3.1.0, instantiate the AdManager object like this:
 
 		mAdsManager = new AdManager(this, YOUR_PUBLISHERID, YOUR_SLOTID, YOUR_PLACEMENTID, true);
 		
@@ -54,6 +55,10 @@ Next, instantiate an AdManager object and make a request to load an ad.
 		<activity
             android:name="com.facebook.ads.InterstitialAdActivity"
             android:configChanges="keyboardHidden|orientation|screenSize" />
+			
+  Or if you don't want to register this activity, you can instantiate the AdManager object like this, then we will show interstitial ad in our own way:
+
+		mAdsManager = new AdManager(this, YOUR_PUBLISHERID, YOUR_SLOTID, YOUR_PLACEMENTID1, YOUR_PLACEMENTID2, true);
 
 > Note: The parameter "this" must be an instance of Activity, because we need it to construct a interstitial view.
 		
