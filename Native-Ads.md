@@ -19,7 +19,8 @@ Next, instantiate an AdManager object and make a request to load an ad.
         @Override
         public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        mAdsManager = new AdManager(this, YOUR_PUBLISHERID, YOUR_SLOTID);
+        //YOUR_PLACEMENTID1 is cpm first, YOUR_PLACEMENTID2 is fill-rate first
+        mAdsManager = new AdManager(this, YOUR_PUBLISHERID, YOUR_SLOTID, YOUR_PLACEMENTID1, YOUR_PLACEMENTID2);
         mAdsManager.setListener(new NativeListener() {
 
         @Override
@@ -64,9 +65,9 @@ Please note that you must register the ad's view with the AdManager instance to 
 
 		mAdManager.registerNativeView(adButton);
 		
-In cases where you re-use the view to show different ads over time, make sure to call unregisterView() before registering the same view with a different instance of AdManager.
+In cases where you re-use the view to show different ads over time, make sure to call unregisterView() and reLoadAd() before registering the same view with a different instance of AdManager.
 
-> Note: If you want to use your own facebook placementId, instantiate the AdManager object like this:
+> Note: If your SDK version is less than 3.1.0, instantiate the AdManager object like this:
 
 		mAdsManager = new AdManager(this, YOUR_PUBLISHERID, YOUR_SLOTID, YOUR_PLACEMENTID, true);
 	
