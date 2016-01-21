@@ -44,7 +44,7 @@ Next, instantiate an AdManager object and make a request to load an ad.
 				ad.displayIcon(iconView);
 				ad.displayCoverImage(converView);
 				adButton.setText(ad.getAdCallToAction());
-				mAdManager.registerNativeView(adButton);
+				mAdsManager.registerNativeView(adButton);
 			}
         }
 
@@ -63,7 +63,7 @@ Next, instantiate an AdManager object and make a request to load an ad.
 	
 Please note that you must register the ad's view with the AdManager instance to enable that. To make the whole view clickable register the view using:
 
-		mAdManager.registerNativeView(adButton);
+		mAdsManager.registerNativeView(adButton);
 		
 In cases where you re-use the view to show different ads over time, make sure to call unregisterView() and reLoadAd() before registering the same view with a different instance of AdManager.
 
